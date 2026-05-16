@@ -9,7 +9,6 @@
 
 **Tools:**  
 <img src="https://skillicons.dev/icons?i=postman,vscode,pycharm,docker,git&theme=dark" height="48" alt="Postman, VS Code, PyCharm, Docker, Git" />
-<img src="./assets/soapui.svg" height="48" alt="SoapUI" />
 <img src="https://cdn.simpleicons.org/googlechrome/4285F4" height="48" alt="Chrome DevTools" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="48" alt="Jira" />
 <img src="https://cdn.simpleicons.org/testrail/65C178" height="48" alt="TestRail" />
