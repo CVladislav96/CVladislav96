@@ -1,4 +1,9 @@
-<h1><strong>Hi there 👋, I'm Vladislav</strong></h1>
+<h1><strong>Hi there 👋, I'm <a href="https://www.linkedin.com/in/vladislav-chiriliuc/" target="_blank">
+    Vladislav
+    <a href="https://www.linkedin.com/in/vladislav-chiriliuc/" target="_blank">
+   
+  </a>
+  </a></strong></h1>
 
 **Languages:**  
 <img src="https://skillicons.dev/icons?i=py,js,html,css,mysql&theme=dark" alt="Python, JavaScript, HTML, CSS, MySQL" />
